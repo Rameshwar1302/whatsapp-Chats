@@ -1,0 +1,167 @@
+/* General page style */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1e1f22;
+    margin: 0;
+    padding: 0;
+    color: #f1f1f1;
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    color: #ffffff;
+    margin-top: 25px;
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+
+/* Create Chat Button Form */
+form[action="./chats/new"] {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+/* Buttons (Create, Edit, Delete) */
+button {
+    background-color: #0078ff;
+    color: #fff;
+    border: none;
+    padding: 9px 16px;
+    font-size: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #005fd6;
+    transform: scale(1.05);
+}
+
+/* Chat list container */
+ul {
+    list-style: none;
+    padding: 0;
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+/* Each chat card */
+li {
+    background: #2e3238;
+    padding: 18px 20px 40px; /* extra space for buttons at top-right */
+    margin-bottom: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+    position: relative;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Timestamp - top-right corner */
+li p {
+    font-size: 12px;
+    color: #bbb;
+    margin: 0;
+    position: absolute;
+    top: 10px;
+    right: 15px;
+}
+
+/* ===== Buttons at top-right corner (below date) ===== */
+li form[action*="edit"],
+li form[action*="_method=DELETE"] {
+    position: absolute;
+    right: 80px;
+}
+
+li form[action*="edit"] {
+    bottom: 15px; /* just below the date */
+}
+
+li form[action*="_method=DELETE"] {
+    bottom: 15px;
+    right: 15px; /* move delete slightly left of edit */
+}
+
+/* Edit button style */
+#edit {
+    background-color: #a1db7a;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#edit:hover {
+    background-color: #8bc964;
+    transform: scale(1.05);
+}
+
+/* Delete button style */
+#delete {
+    background-color: #ea4f4f;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#delete:hover {
+    background-color: #d63f3f;
+    transform: scale(1.05);
+}
+
+/* Chat sender & receiver names */
+strong {
+    color: #4da6ff;
+    font-weight: 600;
+}
+
+/* Message text */
+.msg {
+    display: inline-block;
+    font-size: 16px;
+    color: #f8f8f8;
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+/* Divider line (optional aesthetic) */
+hr {
+    border: 0;
+    border-top: 1px solid #3c3f44;
+    margin: 10px 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    ul {
+        padding: 0 10px;
+    }
+
+    li {
+        padding: 15px 12px 35px;
+    }
+
+    li p {
+        font-size: 11px;
+    }
+
+    #edit, #delete {
+        padding: 4px 8px;
+        font-size: 11px;
+    }
+}

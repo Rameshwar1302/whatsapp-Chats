@@ -1,0 +1,98 @@
+/* General page styling */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1e1f22;
+    color: #f1f1f1;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Page title */
+h1 {
+    margin-top: 25px;
+    font-size: 2rem;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+/* Form container */
+form {
+    background: #2e3238;
+    padding: 20px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    width: 100%;
+    max-width: 400px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels */
+label {
+    font-weight: 600;
+    color: #d1d1d1;
+    margin-bottom: 1px;
+}
+
+/* Input fields and textarea */
+input[type="text"],
+textarea {
+    width: 91%;
+    background-color: #3a3f46;
+    color: #fff;
+    border: 1px solid #555;
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 15px;
+    outline: none;
+    transition: border 0.3s ease, background 0.3s ease;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+    border-color: #4da6ff;
+    background-color: #444b53;
+}
+
+/* Textarea size */
+textarea {
+    resize: none;
+    height: 100px;
+}
+
+/* Submit button */
+button {
+    background-color: #0078ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 5px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #005fd6;
+    transform: translateY(-2px);
+}
+
+/* Add slight spacing between form elements */
+input,
+textarea {
+    margin-bottom: 1px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 500px) {
+    form {
+        width: 85%;
+        padding: 25px;
+    }
+}

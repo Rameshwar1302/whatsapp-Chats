@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>New chat</title>
+  <link rel="stylesheet" href="/newchat.css" />
+</head>
+<body>
+  <main class="container">
+    <form class="chat-form" action="/chats" method="post" autocomplete="off" novalidate>
+      <header class="form-header">
+        <h1>New Chat</h1>
+        <p class="hint">Write a short message and press Send</p>
+      </header>
+
+      <label class="field">
+        <span class="label-text">From</span>
+        <input type="text" name="from" placeholder="Your name" required maxlength="50" autofocus />
+      </label>
+
+      <label class="field">
+        <span class="label-text">To</span>
+        <input type="text" name="to" placeholder="Recipient" required maxlength="50" />
+      </label>
+
+      <label class="field">
+        <span class="label-text">Message</span>
+        <textarea name="msg" placeholder="Your message here..." required maxlength="1000" rows="6"></textarea>
+      </label>
+
+      <div class="row">
+        <button type="submit" class="btn primary">Send</button>
+        <a href="/chats" class="btn ghost">Cancel</a>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
